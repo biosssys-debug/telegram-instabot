@@ -1,0 +1,6 @@
+services:
+  - type: worker
+    name: telegram-instabot
+    env: python
+    startCommand: python bot.py
+    autoDeploy: true
